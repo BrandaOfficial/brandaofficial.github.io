@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#10233f"><meta name="description" content="شرح درخواست یا پرسش خود درباره خدمات علائم تجاری.">
+<title>ثبت درخواست | نشان‌نگار</title><link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="css/style.css"><script defer src="js/config.js"></script><script defer src="js/main.js"></script><script defer src="js/request.js"></script>
+</head><body><a class="skip-link" href="#main" data-i18n="skip">رفتن به محتوای اصلی</a><div id="site-header"></div>
+<main id="main">
+<section class="page-hero"><div class="container"><span class="eyebrow" data-i18n="requestEyebrow">ارتباط با ما</span><h1 data-i18n="requestPageTitle">درخواست خود را شرح دهید</h1><p data-i18n="requestPageLead">موضوع یا پرسش خود را بنویسید تا بتوانیم بهتر متوجه نیاز شما شویم.</p><div class="breadcrumbs"><a href="index.html" data-i18n="home">خانه</a><span>/</span><span data-i18n="navRequest">ثبت درخواست</span></div></div></section>
+<section class="section"><div class="container request-layout">
+<aside class="request-aside"><span class="eyebrow" data-i18n="beforeStart">پیش از شروع</span><h2 data-i18n="requestAsideTitle">چطور درخواست خود را ثبت کنید؟</h2><ol class="steps"><li data-i18n="step1">اطلاعات تماس خود را وارد کنید.</li><li data-i18n="step2">موضوع درخواست را انتخاب کنید.</li><li data-i18n="step3">مسئله را تا حد امکان روشن شرح دهید.</li></ol><div class="notice notice-warning"><strong data-i18n="privacyTitle">توجه به محرمانگی</strong><span data-i18n="privacyText">در این نسخه آزمایشی، اطلاعات فرم به سرور ارسال یا ذخیره نمی‌شود. اطلاعات هویتی حساس، رمزها یا اسناد محرمانه را در فرم آزمایشی وارد نکنید.</span></div></aside>
+<div class="form-card"><form id="request-form" novalidate>
+<div class="form-heading"><h2 data-i18n="formTitle">فرم ثبت درخواست</h2><p data-i18n="formSubtitle">فیلدهای ستاره‌دار الزامی هستند.</p></div>
+<div class="form-grid">
+<div class="field"><label for="full-name" data-i18n="fullName">نام و نام خانوادگی *</label><input id="full-name" name="name" type="text" autocomplete="name" required minlength="2" placeholder="نام شما" data-i18n-placeholder="namePlaceholder"></div>
+<div class="field"><label for="phone" data-i18n="phone">شماره تماس *</label><input id="phone" name="phone" type="tel" autocomplete="tel" required placeholder="مثلاً 0912..." data-i18n-placeholder="phonePlaceholder"></div>
+<div class="field"><label for="email" data-i18n="email">ایمیل (اختیاری)</label><input id="email" name="email" type="email" autocomplete="email" placeholder="name@example.com"></div>
+<div class="field"><label for="category" data-i18n="category">موضوع درخواست *</label><select id="category" name="category" required><option value="" data-i18n="chooseOption">انتخاب کنید</option><option value="search" data-i18n="catSearch">بررسی نام یا علامت</option><option value="registration" data-i18n="catRegistration">ثبت علامت تجاری</option><option value="classification" data-i18n="catClassification">طبقه‌بندی کالا و خدمات</option><option value="objection" data-i18n="catObjection">اخطار یا اعتراض</option><option value="renewal" data-i18n="catRenewal">تمدید یا انتقال</option><option value="other" data-i18n="catOther">سایر موارد</option></select></div>
+<div class="field field-full"><label for="subject" data-i18n="subject">عنوان درخواست *</label><input id="subject" name="subject" type="text" required minlength="4" placeholder="موضوع را در یک جمله بنویسید" data-i18n-placeholder="subjectPlaceholder"></div>
+<div class="field field-full"><label for="details" data-i18n="details">شرح درخواست یا مشکل *</label><textarea id="details" name="details" rows="7" required minlength="20" placeholder="لطفاً موضوع، شرایط و پرسش خود را توضیح دهید..." data-i18n-placeholder="detailsPlaceholder"></textarea><small data-i18n="detailsHint">حداقل ۲۰ نویسه وارد کنید. از درج اطلاعات حساس خودداری کنید.</small></div>
+<div class="field field-full consent-field"><label class="checkbox-label"><input type="checkbox" id="consent" required><span data-i18n="consent">تأیید می‌کنم که اطلاعات واردشده صرفاً برای نمایش آزمایشی فرم استفاده می‌شود.</span></label></div>
+<div class="field field-full"><button class="button button-dark submit-button" type="submit" data-i18n="submitRequest">بررسی فرم</button><p class="form-status" id="form-status" role="status" aria-live="polite"></p></div>
+</div></form></div>
+</div></section></main><div id="site-footer"></div></body></html>

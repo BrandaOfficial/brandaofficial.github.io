@@ -1,3 +1,4 @@
+
 services:
   db:
     image: postgres:17-alpine
@@ -6,6 +7,8 @@ services:
       POSTGRES_DB: trademark_db
       POSTGRES_USER: trademark_app
       POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Set POSTGRES_PASSWORD in backend/.env}
+    ports:
+      - "127.0.0.1:5433:5432"
     volumes: [postgres_data:/var/lib/postgresql/data]
     healthcheck:
       test: ["CMD-SHELL","pg_isready -U trademark_app -d trademark_db"]
@@ -13,6 +16,7 @@ services:
       timeout: 5s
       retries: 10
     networks: [private]
+
   api:
     build: .
     restart: unless-stopped
@@ -28,7 +32,9 @@ services:
       db:
         condition: service_healthy
     networks: [private]
+
 volumes:
   postgres_data:
+
 networks:
   private:

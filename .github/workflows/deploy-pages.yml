@@ -27,6 +27,7 @@ jobs:
         run: |
           mkdir -p _site
           cp index.html about.html services.html request.html articles.html _site/
+          cp google92738058e8454a1d.html _site/
           cp robots.txt sitemap.xml _site/
           cp -R css js assets articles _site/
           touch _site/.nojekyll

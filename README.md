@@ -1,4 +1,4 @@
-# Neshan Negar — Trademark & IP Services
+# Branda — Trademark & IP Services
 
 Bilingual Persian/English static frontend with a separately deployable backend.
 
